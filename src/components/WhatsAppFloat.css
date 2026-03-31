@@ -1,0 +1,35 @@
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+
+  background: #25d366;
+  color: white;
+
+  width: 60px;
+  height: 60px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+  font-size: 28px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  z-index: 1000;
+
+  transition: transform 0.3s;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .whatsapp-float {
+    width: 70px;
+    height: 70px;
+    font-size: 32px;
+  }
+}
